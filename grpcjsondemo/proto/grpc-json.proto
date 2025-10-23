@@ -1,0 +1,15 @@
+syntax = "proto3";
+
+package grpcjson;
+option go_package = "grpcjson/grpcjsonpb";
+
+message Data {
+  string name = 1;
+  int32 age = 2;
+}
+
+service DataService {
+  rpc SendData (Data) returns (Empty);
+}
+
+message Empty {}
